@@ -1,0 +1,39 @@
+SQL tutorial-Learning SQL from Scratch
+-PROJECT OVERVIEW
+this tutorial focuses on understanding relational database, writing SQL queries, retrieving data,
+performing basic data manipulation, and analysis using microsoft SQL server management studio(SSMS).
+-Learning Objective
+    -Understanding database concepts and relational database.
+    -Learn how to cerate databases and tables.
+    -Explore relationships between tables.
+    -Retrieving data using SELECT statements
+    -Filter records using WHERE.
+    -Sort data using ORDER BY.
+    -Perform calculations using aggregate functions.
+    -Works with SQL operators and conditons.
+    -Understand JOIN operations.
+    -Use functions to manipulate and analyze data.
+
+TOOLS USED
+    -Microsoft SQL Server.
+    -SQL Server Management Studio(SSMS).
+TOPIC COVERED
+    -Intoduction to SQL and databases.
+    -Creating databases and Table.
+    -Datatype: interger, varchar,date.....
+    -primary key and foreign key
+    -Database relationship:one-to-one, one-to-many and many- to-many.
+    -SELECT and DISTINCT statements.
+    --WHERE,GROUP BY, and ORDER BY.
+    -Aggregate functions: SUM, COUNT, AVG, MIN, MAX.
+    --Logical statements, SQL operators and SQL operands
+    - String functions.
+    -SQL JOINS
+    -Data filtering and sorting.
+
+PROJECT GOAL
+My goal is to develop strong SQL skills and apply them to real_world datasets and
+data analysis projects as i work towards becoming a professional Data analyst.
+
+
+Aspiring Data Analyst || Excel || SQL || Power BI
